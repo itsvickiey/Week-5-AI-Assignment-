@@ -4,4 +4,3 @@ seaborn
 numpy
 scikit-learn
 streamlit
-python
